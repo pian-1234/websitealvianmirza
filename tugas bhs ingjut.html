@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Wajib - Unit 1 & 2 Study Guide</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--pri:#2563eb;--pri2:#1e40af;--txt:#1f2937;--mut:#6b7280;--ok:#16a34a;--bad:#dc2626;--bd:#e5e7eb}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+header{background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+nav{max-width:1000px;margin:auto;display:flex;flex-wrap:wrap;gap:6px;padding:10px 16px;align-items:center}
+nav .brand{font-weight:700;margin-right:auto}
+nav button{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;padding:8px 16px;border-radius:999px;cursor:pointer;font-size:.95rem}
+nav button.active,nav button:hover{background:#fff;color:var(--pri2)}
+main{max-width:1000px;margin:auto;padding:20px 16px 60px}
+.page{display:none}.page.active{display:block;animation:f .3s}
+@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+.hero{text-align:center;padding:50px 20px;background:var(--card);border-radius:16px;border:1px solid var(--bd)}
+.hero h1{margin:0 0 8px;font-size:2rem;color:var(--pri2)}
+.hero .meta{display:inline-block;text-align:left;margin-top:16px;background:var(--bg);padding:14px 22px;border-radius:12px}
+.hero .meta p{margin:4px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:20px;margin-bottom:14px}
+.cards .card{margin-bottom:0}
+h2{color:var(--pri2);border-bottom:3px solid var(--pri);padding-bottom:6px;margin-top:34px}
+h3{color:var(--pri);margin-bottom:4px}
+.formula{background:#eff6ff;border-left:4px solid var(--pri);padding:8px 12px;border-radius:6px;margin:6px 0;font-family:Consolas,monospace;font-size:.92rem;overflow-x:auto}
+.ex{background:#f0fdf4;border-left:4px solid var(--ok);padding:8px 12px;border-radius:6px;margin:8px 0}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:.95rem}
+th,td{padding:9px 12px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}
+th{background:var(--pri);color:#fff}
+.tw{overflow-x:auto;border-radius:10px;border:1px solid var(--bd)}
+.q{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:12px 0}
+.q p{margin:0 0 10px;font-weight:600}
+.q label{display:block;padding:8px 12px;margin:6px 0;border:1px solid var(--bd);border-radius:8px;cursor:pointer}
+.q label:hover{background:#eff6ff}
+.q.right{border-color:var(--ok);background:#f0fdf4}.q.wrong{border-color:var(--bad);background:#fef2f2}
+.fb{margin-top:8px;font-size:.9rem}
+.btn{background:var(--pri);color:#fff;border:none;padding:11px 24px;border-radius:10px;font-size:1rem;cursor:pointer;margin:4px 8px 4px 0}
+.btn:hover{background:var(--pri2)}.btn.sec{background:var(--mut)}
+.score{font-size:1.2rem;font-weight:700;margin-top:14px}
+footer{text-align:center;color:var(--mut);padding:20px;font-size:.85rem}
+@media(max-width:600px){.hero h1{font-size:1.5rem}nav .brand{width:100%}}
+</style>
+</head>
+<body>
+<header><nav>
+<span class="brand">📘 English Wajib</span>
+<button class="active" data-p="home">Home</button>
+<button data-p="u1">Unit 1</button>
+<button data-p="u2">Unit 2</button>
+</nav></header>
+
+<main>
+<!-- HOME -->
+<section id="home" class="page active">
+<div class="hero">
+<h1>Interactive Study Guide: Unit 1 & Unit 2</h1>
+<p><strong>Subject:</strong> Bahasa Inggris Wajib</p>
+<div class="meta">
+<p><strong>Class:</strong> ______ (isi kelas kamu)</p>
+<p><strong>Student / Group:</strong> ______ (isi nama kamu / anggota kelompok)</p>
+</div>
+<p style="margin-top:20px;color:var(--mut)">Pelajari materi, hafalkan kosakata, lalu uji dirimu lewat kuis interaktif.</p>
+</div>
+<div class="cards">
+<div class="card"><h3>Unit 1</h3><p><strong>Outstanding People</strong><br>Simple Past, relative clauses (who/which/whose), 13 kosakata, kuis 5 soal.</p><button class="btn" onclick="go('u1')">Buka Unit 1</button></div>
+<div class="card"><h3>Unit 2</h3><p><strong>Survival</strong><br>Past Continuous, Past Perfect, struktur narrative text, 13 kosakata, kuis 5 soal.</p><button class="btn" onclick="go('u2')">Buka Unit 2</button></div>
+</div>
+</section>
+
+<!-- UNIT 1 -->
+<section id="u1" class="page">
+<h2>Unit 1: Outstanding People</h2>
+<div class="card"><h3>Topic & Theme Overview</h3>
+<p>Unit ini membahas tokoh-tokoh luar biasa yang berprestasi dan menginspirasi, baik di bidang sains, pendidikan, olahraga, maupun sosial. Fokus komunikatifnya adalah membaca dan menulis biografi, menceritakan pencapaian dan perjuangan seorang tokoh, serta mendeskripsikan orang menggunakan kalimat yang informatif.</p></div>
+
+<h2>Grammar Focus</h2>
+<div class="card"><h3>1. Simple Past Tense (Verbal)</h3>
+<p><strong>Fungsi:</strong> menceritakan peristiwa yang sudah selesai di masa lampau, khas teks biografi. <strong>Time markers:</strong> in 1903, last year, two years ago, yesterday, when she was young, in her childhood.</p>
+<div class="formula">(+) S + V2 + O</div>
+<div class="formula">(-) S + did not + V1 + O</div>
+<div class="formula">(?) Did + S + V1 + O ?</div>
+<div class="ex">1. Marie Curie won the Nobel Prize twice.<br>2. Kartini did not stop fighting for girls' education.<br>3. Did Einstein develop the theory of relativity?</div></div>
+
+<div class="card"><h3>2. Simple Past Tense (To Be)</h3>
+<p>Gunakan <strong>was</strong> (I, he, she, it) dan <strong>were</strong> (you, we, they, jamak). Dipakai untuk menggambarkan keadaan atau identitas tokoh di masa lalu.</p>
+<div class="formula">(+) S + was/were + complement</div>
+<div class="formula">(-) S + was/were + not + complement</div>
+<div class="formula">(?) Was/Were + S + complement ?</div>
+<div class="ex">1. Kartini was a pioneer of women's education in Indonesia.<br>2. His parents were not wealthy.<br>3. Was she a talented scientist?</div></div>
+
+<div class="card"><h3>3. Relative Clauses (who, which, whose)</h3>
+<p>Dipakai untuk menambah informasi tentang orang atau benda. <strong>Who</strong> untuk orang, <strong>which</strong> untuk benda/hewan, <strong>whose</strong> untuk kepemilikan.</p>
+<div class="formula">Noun (person) + who + verb ...</div>
+<div class="formula">Noun (thing) + which + verb ...</div>
+<div class="formula">Noun + whose + noun + verb ...</div>
+<div class="ex">1. Habibie is an engineer who designed aircraft.<br>2. She wrote a book which inspired many young people.<br>3. He is the scientist whose discovery changed medicine.</div></div>
+
+<h2>Key Vocabulary</h2>
+<div class="tw"><table><thead><tr><th>Word</th><th>Meaning</th><th>Context Example</th></tr></thead><tbody id="v1"></tbody></table></div>
+
+<h2>Interactive Practice Quiz (Unit 1)</h2>
+<div id="quiz1"></div>
+<button class="btn" onclick="check(1)">Check Answers</button><button class="btn sec" onclick="reset(1)">Reset</button>
+<div class="score" id="s1"></div>
+</section>
+
+<!-- UNIT 2 -->
+<section id="u2" class="page">
+<h2>Unit 2: Survival</h2>
+<div class="card"><h3>Topic & Theme Overview</h3>
+<p>Unit ini membahas kisah bertahan hidup (survival) dalam situasi berbahaya, seperti tersesat di hutan, bencana alam, atau kecelakaan. Fokus komunikatifnya adalah membaca dan menulis narrative text, yaitu menceritakan rangkaian kejadian, masalah yang muncul, dan bagaimana tokoh menyelesaikannya.</p></div>
+
+<h2>Grammar Focus</h2>
+<div class="card"><h3>1. Past Continuous Tense</h3>
+<p><strong>Fungsi:</strong> kegiatan yang sedang berlangsung pada waktu tertentu di masa lampau, atau kegiatan yang terpotong kejadian lain. <strong>Time markers:</strong> while, when, at 8 p.m. yesterday, all night, at that time.</p>
+<div class="formula">(+) S + was/were + V-ing</div>
+<div class="formula">(-) S + was/were + not + V-ing</div>
+<div class="formula">(?) Was/Were + S + V-ing ?</div>
+<div class="ex">1. We were hiking when the storm began.<br>2. He was not carrying enough water.<br>3. Were they sleeping when the earthquake happened?</div></div>
+
+<div class="card"><h3>2. Past Perfect Tense</h3>
+<p><strong>Fungsi:</strong> kejadian yang sudah selesai <em>sebelum</em> kejadian lampau lainnya. <strong>Time markers:</strong> before, after, by the time, already, when.</p>
+<div class="formula">(+) S + had + V3</div>
+<div class="formula">(-) S + had not (hadn't) + V3</div>
+<div class="formula">(?) Had + S + V3 ?</div>
+<div class="ex">1. By the time help arrived, the hikers had finished their food.<br>2. They had not found any shelter before night came.<br>3. Had the rescuers reached the island before dawn?</div></div>
+
+<div class="card"><h3>3. Narrative Text Structure</h3>
+<div class="formula">Orientation → Complication → Resolution → Coda (optional)</div>
+<p><strong>Orientation:</strong> pengenalan tokoh, tempat, waktu. <strong>Complication:</strong> masalah atau bahaya muncul. <strong>Resolution:</strong> penyelesaian masalah. <strong>Coda:</strong> pesan moral atau kesimpulan. Teks ditulis dalam past tense dengan kata penghubung seperti <em>one day, suddenly, then, finally</em>.</p>
+<div class="ex">1. One day, three students were climbing a mountain. (Orientation)<br>2. Suddenly, thick fog covered the path. (Complication)<br>3. Finally, a rescue team found them safely. (Resolution)</div></div>
+
+<h2>Key Vocabulary</h2>
+<div class="tw"><table><thead><tr><th>Word</th><th>Meaning</th><th>Context Example</th></tr></thead><tbody id="v2"></tbody></table></div>
+
+<h2>Interactive Practice Quiz (Unit 2)</h2>
+<div id="quiz2"></div>
+<button class="btn" onclick="check(2)">Check Answers</button><button class="btn sec" onclick="reset(2)">Reset</button>
+<div class="score" id="s2"></div>
+</section>
+</main>
+<footer>© 2026 English Wajib Study Guide · Dibuat untuk tugas Bahasa Inggris Wajib</footer>
+
+<script>
+const vocab={
+1:[
+["outstanding","luar biasa, menonjol","She was an outstanding student."],
+["achievement","pencapaian","Winning the prize was his greatest achievement."],
+["inspire","menginspirasi","Her story inspires many young people."],
+["determination","tekad","His determination helped him succeed."],
+["award","penghargaan","He received an award for his research."],
+["pioneer","perintis","Kartini was a pioneer of women's education."],
+["invent","menciptakan","Edison invented the light bulb."],
+["contribution","kontribusi","Her contribution to science was huge."],
+["dedicate","mengabdikan","He dedicated his life to helping others."],
+["perseverance","ketekunan","Perseverance led her to success."],
+["talented","berbakat","The talented singer won the competition."],
+["recognize","mengakui","The world recognized his achievements."],
+["struggle","perjuangan","She overcame many struggles in her life."]
+],
+2:[
+["survive","bertahan hidup","They survived in the forest for a week."],
+["rescue","menyelamatkan","The team rescued the lost climbers."],
+["shelter","tempat berlindung","We built a shelter from branches."],
+["stranded","terdampar / terjebak","The tourists were stranded on the island."],
+["wilderness","hutan belantara","He got lost in the wilderness."],
+["supplies","persediaan","They ran out of food supplies."],
+["endure","menahan, bertahan","She endured the cold weather."],
+["desperate","putus asa","He felt desperate without water."],
+["hazard","bahaya","Fog is a hazard for climbers."],
+["panic","panik","Do not panic in an emergency."],
+["courage","keberanian","They showed great courage."],
+["flee","melarikan diri","People fled from the flood."],
+["injured","terluka","The injured man needed help."]
+]};
+const quiz={
+1:[
+{q:"Marie Curie ____ the Nobel Prize in 1903.",o:["win","wins","won","winning"],a:2,e:"In 1903 = lampau, maka V2: won."},
+{q:"Kartini ____ a pioneer of women's education.",o:["is","was","were","are"],a:1,e:"Subjek tunggal masa lalu memakai was."},
+{q:"B.J. Habibie is the man ____ designed airplanes.",o:["which","who","whose","where"],a:1,e:"Who dipakai untuk orang sebagai subjek."},
+{q:"Did Einstein ____ the theory of relativity?",o:["developed","develop","develops","developing"],a:1,e:"Setelah did memakai V1: develop."},
+{q:"A person who is the first to do something new is called a ____.",o:["pioneer","victim","tourist","rival"],a:0,e:"Pioneer = perintis."}
+],
+2:[
+{q:"While we ____ in the forest, it began to rain.",o:["walked","were walking","are walking","had walk"],a:1,e:"Kegiatan berlangsung lalu terpotong: past continuous."},
+{q:"By the time the rescuers arrived, the hikers ____ all their water.",o:["drank","had drunk","were drinking","drink"],a:1,e:"By the time + kejadian lebih dulu: past perfect."},
+{q:"At 9 p.m. yesterday, she ____ a shelter.",o:["built","was building","builds","has built"],a:1,e:"Waktu spesifik di masa lalu: was building."},
+{q:"They ____ not eaten for two days before help came.",o:["have","had","were","did"],a:1,e:"Past perfect negatif: had not + V3."},
+{q:"'Stranded' means ____.",o:["unable to leave a place","very happy","strong and fast","well prepared"],a:0,e:"Stranded = terdampar / terjebak."}
+]};
+
+function go(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.p===id));
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.p));
+
+[1,2].forEach(u=>{
+ document.getElementById('v'+u).innerHTML=vocab[u].map(r=>`<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td><em>${r[2]}</em></td></tr>`).join('');
+ render(u);
+});
+function render(u){
+ document.getElementById('quiz'+u).innerHTML=quiz[u].map((x,i)=>`
+  <div class="q" id="q${u}_${i}"><p>${i+1}. ${x.q}</p>
+  ${x.o.map((o,j)=>`<label><input type="radio" name="q${u}_${i}" value="${j}"> ${String.fromCharCode(65+j)}. ${o}</label>`).join('')}
+  <div class="fb"></div></div>`).join('');
+}
+function check(u){
+ let s=0;
+ quiz[u].forEach((x,i)=>{
+  const box=document.getElementById(`q${u}_${i}`);
+  const sel=box.querySelector('input:checked');
+  const fb=box.querySelector('.fb');
+  box.classList.remove('right','wrong');
+  if(!sel){fb.textContent="⚠️ Belum dijawab.";box.classList.add('wrong');return;}
+  if(+sel.value===x.a){s++;box.classList.add('right');fb.textContent="✅ Benar! "+x.e;}
+  else{box.classList.add('wrong');fb.textContent="❌ Salah. Jawaban benar: "+x.o[x.a]+". "+x.e;}
+ });
+ const n=quiz[u].length;
+ document.getElementById('s'+u).textContent=`Skor kamu: ${s} / ${n} (${Math.round(s/n*100)}%) ${s===n?'🎉 Sempurna!':s>=3?'👍 Bagus!':'📖 Pelajari lagi materinya.'}`;
+}
+function reset(u){render(u);document.getElementById('s'+u).textContent="";}
+</script>
+</body>
+</html>
